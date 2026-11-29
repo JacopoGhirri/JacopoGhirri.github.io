@@ -1,0 +1,1 @@
+{%- if include.date == nil or include.date == "" -%}Present{%- else -%}{%- assign cv_parts = include.date | split: "-" -%}{%- assign cv_months = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," -%}{%- assign cv_mi = cv_parts[1] | plus: 0 | minus: 1 -%}{{ cv_months[cv_mi] }} {{ cv_parts[0] }}{%- endif -%}

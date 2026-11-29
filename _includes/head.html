@@ -1,0 +1,85 @@
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title | escape }}</title>
+    <script>try{if(localStorage.getItem('darkMode')==='enabled')document.documentElement.classList.add('dark-mode');}catch(e){}</script>
+
+    <!-- SEO Meta -->
+    <meta name="description" content="{{ page.description | escape }}">
+    <meta name="author" content="Jacopo Ghirri">
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+{% if page.noindex %}    <meta name="robots" content="noindex">
+{% endif %}
+    <!-- OpenGraph -->
+    <meta property="og:title" content="{{ page.title | escape }}">
+    <meta property="og:site_name" content="Jacopo Ghirri">
+    <meta property="og:description" content="{{ page.og_description | default: page.description | escape }}">
+    <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+    <meta property="og:image" content="https://jacopoghirri.github.io/images/PersonalPhoto.jpg">
+    <meta property="og:type" content="profile">
+    <meta property="profile:first_name" content="Jacopo">
+    <meta property="profile:last_name" content="Ghirri">
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/images/favicon/site.webmanifest">
+
+    <!-- JSON-LD Structured Data -->
+{% if page.person_jsonld %}    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Jacopo Ghirri",
+      "alternateName": ["Jacopo Ghirri - Researcher", "Ghirri Jacopo", "Ghirri", "JG", "GJ"],
+      "givenName": "Jacopo",
+      "familyName": "Ghirri",
+      "jobTitle": "Applied ML/AI Researcher - R&D",
+      "description": "R&D engineer and AI researcher with a PhD in mathematical modeling, deep learning and statistical inference from Politecnico di Milano. Works on machine learning for risk management and forecasting at Kline; previously visiting researcher at Mila and affiliated researcher at the RFF-CMCC European Institute on Economics and the Environment.",
+      "url": "https://jacopoghirri.github.io/",
+      "image": "https://jacopoghirri.github.io/images/PersonalPhoto.jpg",
+      "email": "mailto:jacopo.ghirri@gmail.com",
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "Politecnico di Milano",
+          "url": "https://www.polimi.it/"
+        },
+        {
+          "@type": "Organization",
+          "name": "RFF-CMCC European Institute on Economics and the Environment",
+          "url": "https://www.eiee.org/"
+        },
+        {
+          "@type": "Organization",
+          "name": "Mila – Quebec AI Institute",
+          "url": "https://mila.quebec/en"
+        }
+      ],
+      "supervisor": {
+        "@type": "Person",
+        "name": "Massimo Tavoni",
+        "url": "https://scholar.google.com/citations?user=jtRH0iwAAAAJ"
+      },
+      "sameAs": [
+        "https://github.com/JacopoGhirri",
+        "https://www.linkedin.com/in/jacopoghirri/",
+        "https://scholar.google.com/citations?user=IvDbPpcAAAAJ",
+        "https://orcid.org/0000-0002-4181-5797"
+      ]
+    }
+    </script>
+{% endif %}    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Jacopo Ghirri",
+      "url": "https://jacopoghirri.github.io/"
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..800;1,6..72,400..800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="/styles.css">

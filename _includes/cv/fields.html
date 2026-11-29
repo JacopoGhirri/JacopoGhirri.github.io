@@ -1,0 +1,5 @@
+<div class="timeline-title">{{ include.entry.title }}</div>
+<div class="timeline-subtitle">{% if include.entry.url %}<a href="{{ include.entry.url }}" target="_blank" rel="noopener">{{ include.entry.institution }}</a>{% else %}{{ include.entry.institution }}{% endif %}</div>
+<div class="timeline-location">{{ include.entry.location }}</div>
+{% if include.entry.description %}<div class="timeline-description">{{ include.entry.description }}</div>
+{% endif %}

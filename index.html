@@ -1,110 +1,34 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jacopo Ghirri — ML/AI Researcher</title>
+---
+layout: default
+title: "Jacopo Ghirri — ML/AI Researcher"
+description: "Jacopo Ghirri — ML/AI researcher and R&D engineer with a PhD in mathematical modeling, deep learning and statistical inference. Personal website with research, projects, and CV."
+og_description: "R&D engineer and AI researcher, PhD from Politecnico di Milano, formerly visiting researcher at Mila."
+permalink: /
+nav: home
+person_jsonld: true
+---
+<div class="profile-section">
+    <img src="/images/PersonalPhoto.jpg" alt="Photo of Jacopo Ghirri" class="profile-image">
 
-    <!-- SEO Meta -->
-    <meta name="description" content="Jacopo Ghirri — ML/AI researcher and R&D engineer with a PhD in mathematical modeling, deep learning and statistical inference. Personal website with research, projects, and CV.">
-    <meta name="author" content="Jacopo Ghirri">
-    <link rel="canonical" href="https://jacopoghirri.github.io/">
+    <div class="bio">
+        <h1>Jacopo Ghirri</h1>
+        <p><strong>ML/AI Researcher and R&amp;D Engineer</strong></p>
 
-    <!-- OpenGraph -->
-    <meta property="og:title" content="Jacopo Ghirri — ML/AI Researcher">
-    <meta property="og:site_name" content="Jacopo Ghirri">
-    <meta property="og:description" content="R&D engineer and AI researcher, PhD from Politecnico di Milano, formerly visiting researcher at Mila.">
-    <meta property="og:url" content="https://jacopoghirri.github.io/">
-    <meta property="og:image" content="https://jacopoghirri.github.io/images/PersonalPhoto.jpg">
-    <meta property="og:type" content="profile">
-    <meta property="profile:first_name" content="Jacopo">
-    <meta property="profile:last_name" content="Ghirri">
+        <p>I am an R&amp;D engineer and AI researcher with a PhD in mathematical modeling, deep learning and statistical inference from
+        <a href="https://www.polimi.it/" target="_blank">Politecnico di Milano</a>.
+        I build machine learning models (generative models, deep time-series forecasting, variational inference) for large-scale data,
+        with a focus on uncertainty quantification and robust decision-making.</p>
 
-    <!-- Favicon -->
-    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon/favicon-16x16.png">
-    <link rel="manifest" href="/images/favicon/site.webmanifest">
+        <p>I currently work as an Applied ML/AI Researcher (R&amp;D) at <a href="https://www.kline.it/" target="_blank">Kline</a> in Milan, applying machine learning to risk management, forecasting and optimization in the financial sector.
+        Previously, I was a visiting researcher at <a href="https://mila.quebec/en" target="_blank">Mila – Quebec AI Institute</a>, and an affiliated researcher at the
+        <a href="https://www.eiee.org/" target="_blank">RFF-CMCC European Institute on Economics and the Environment</a>.</p>
 
-    <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Jacopo Ghirri",
-      "alternateName": ["Jacopo Ghirri - Researcher", "Ghirri Jacopo", "Ghirri", "JG", "GJ"],
-      "givenName": "Jacopo",
-      "familyName": "Ghirri",
-      "jobTitle": "Applied ML/AI Researcher - R&D",
-      "description": "R&D engineer and AI researcher with a PhD in mathematical modeling, deep learning and statistical inference from Politecnico di Milano. Works on machine learning for risk management and forecasting at Kline; previously visiting researcher at Mila and affiliated researcher at the RFF-CMCC European Institute on Economics and the Environment.",
-      "url": "https://jacopoghirri.github.io/",
-      "image": "https://jacopoghirri.github.io/images/PersonalPhoto.jpg",
-      "email": "mailto:jacopo.ghirri@gmail.com",
-      "affiliation": [
-        {
-          "@type": "Organization",
-          "name": "Politecnico di Milano",
-          "url": "https://www.polimi.it/"
-        },
-        {
-          "@type": "Organization",
-          "name": "RFF-CMCC European Institute on Economics and the Environment",
-          "url": "https://www.eiee.org/"
-        },
-        {
-          "@type": "Organization",
-          "name": "Mila – Quebec AI Institute",
-          "url": "https://mila.quebec/en"
-        }
-      ],
-      "supervisor": {
-        "@type": "Person",
-        "name": "Massimo Tavoni",
-        "url": "https://scholar.google.com/citations?user=jtRH0iwAAAAJ"
-      },
-      "sameAs": [
-        "https://github.com/JacopoGhirri",
-        "https://www.linkedin.com/in/jacopoghirri/",
-        "https://scholar.google.com/citations?user=IvDbPpcAAAAJ",
-        "https://orcid.org/0000-0002-4181-5797"
-      ]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Jacopo Ghirri",
-      "url": "jacopoghirri.github.io"
-    }
-    </script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..800;1,6..72,400..800&display=swap">
-    <link rel="stylesheet" href="styles.css">
-</head>
-
-<body>
-
-<header class="site-header">
-    <h1>Jacopo Ghirri — ML/AI Researcher</h1>
-</header>
-
-<nav>
-    <ul>
-        <li><a href="/" data-page="home">Home</a></li>
-        <li><a href="/research" data-page="research">Research</a></li>
-        <li><a href="/projects" data-page="projects">Projects</a></li>
-        <li><a href="/cv" data-page="cv">CV</a></li>
-    </ul>
-    <button class="dark-mode-toggle" id="darkModeToggle">🌙 Dark</button>
-</nav>
-
-<div class="container">
-    <div id="pageContent"></div>
+        <div class="contact-links">
+            <a href="mailto:jacopo.ghirri@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+            <a href="https://github.com/JacopoGhirri" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/jacopoghirri" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://scholar.google.com/citations?user=IvDbPpcAAAAJ&hl=en" target="_blank" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+            <a href="https://orcid.org/0000-0002-4181-5797" target="_blank" title="ORCiD"><i class="fab fa-orcid"></i></a>
+        </div>
+    </div>
 </div>
-
-<script src="script.js"></script>
-</body>
-</html>

@@ -528,6 +528,16 @@ footer {
     padding: 2rem;
     color: var(--text-muted);
     margin-top: 3rem;
+    font-size: 0.85rem;
+}
+
+footer p {
+    margin: 0.25rem 0;
+}
+
+footer a {
+    color: inherit;
+    text-decoration: underline;
 }
 
 /* ========================================

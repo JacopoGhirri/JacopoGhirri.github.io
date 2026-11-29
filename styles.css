@@ -33,7 +33,7 @@
 }
 
 /* Dark Mode Variables */
-body.dark-mode {
+html.dark-mode {
     --primary-color: #58a6ff;
     --primary-dark: #79c3fc;
 
@@ -599,17 +599,17 @@ footer {
 /* ========================================
    DARK MODE SPECIFIC ADJUSTMENTS
    ======================================== */
-body.dark-mode .timeline-content {
+html.dark-mode .timeline-content {
     background: var(--bg-project);
     border-color: var(--border-color);
 }
 
-body.dark-mode .timeline-icon {
+html.dark-mode .timeline-icon {
     background-color: var(--primary-color);
     border-color: var(--bg-card);
 }
 
-body.dark-mode .timeline-position.concurrent {
+html.dark-mode .timeline-position.concurrent {
     background: linear-gradient(to bottom, transparent 0%, var(--bg-card) 100%);
     border-top-color: var(--border-color);
 }

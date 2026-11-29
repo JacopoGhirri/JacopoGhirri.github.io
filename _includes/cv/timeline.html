@@ -1,0 +1,21 @@
+<h2>{{ include.title }}</h2>
+<div class="timeline">
+{% for entry in include.entries %}
+<div class="timeline-item">
+<div class="timeline-icon"></div>
+<div class="timeline-content">
+<div class="timeline-date{% if entry.end == nil or entry.end == "" %} current{% endif %}">{% include cv/date.html date=entry.start %} – {% include cv/date.html date=entry.end %}</div>
+<div class="timeline-position">
+{% include cv/fields.html entry=entry %}
+</div>
+{% for child in entry.concurrent %}
+<div class="timeline-position concurrent">
+<div class="concurrent-badge">Concurrent</div>
+<div class="timeline-date-inline">{% include cv/date.html date=child.start %} – {% include cv/date.html date=child.end %}</div>
+{% include cv/fields.html entry=child %}
+</div>
+{% endfor %}
+</div>
+</div>
+{% endfor %}
+</div>

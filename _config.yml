@@ -1,0 +1,22 @@
+title: Jacopo Ghirri
+url: "https://jacopoghirri.github.io"
+baseurl: ""
+
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - vendor
+  - .bundle
+  - .jekyll-cache
+  - node_modules
+
+defaults:
+  - scope:
+      path: "google35895e8dd5f4ade8.html"
+    values:
+      sitemap: false

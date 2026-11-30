@@ -217,6 +217,12 @@ a:hover {
     border-radius: 50%;
     object-fit: cover;
     border: 4px solid var(--border-color);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.profile-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(23, 162, 184, 0.3);
 }
 
 .bio {
@@ -256,8 +262,16 @@ a:hover {
    ======================================== */
 .publication {
     margin-bottom: 2rem;
-    padding-bottom: 1.5rem;
+    padding: 1rem 1rem 1.5rem;
     border-bottom: 1px solid var(--border-light);
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+
+.publication:hover {
+    transform: scale(1.02);
+    background-color: var(--bg-project);
+    box-shadow: 0 5px 20px rgba(23, 162, 184, 0.2);
 }
 
 .publication:last-child {
@@ -294,6 +308,12 @@ a:hover {
     background-color: var(--bg-project);
     border-radius: 6px;
     border-left: 4px solid var(--border-color);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 20px rgba(23, 162, 184, 0.2);
 }
 
 .project h3 {

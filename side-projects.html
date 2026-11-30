@@ -1,0 +1,20 @@
+---
+layout: default
+title: "Side Projects — Jacopo Ghirri"
+description: "Things Jacopo Ghirri builds for fun, outside research."
+permalink: /side-projects/
+nav: side-projects
+---
+<h2>Side projects</h2>
+<p>Things I build for fun, outside research.</p>
+
+<div class="project">
+    <h3>Game Boy / GBC / GBA emulator</h3>
+    <figure class="project-figure">
+        <img src="/images/side-projects/cgb-acid2.png" alt="The emulator's output for the cgb-acid2 test ROM: a smiley face drawn only when the graphics are emulated correctly" width="160" height="144">
+        <figcaption>Emulator output for the cgb-acid2 test ROM.</figcaption>
+    </figure>
+    <p>A Game Boy, Game Boy Color and Game Boy Advance emulator in Rust that I didn't write a single line of. I'd never used Rust or touched emulation: the question was whether engineering direction alone (planning, scoping, deciding what counts as "done") is enough to ship a working product in an unfamiliar field, with Claude Code agents doing all the implementation.</p>
+    <p>My role was the plan and the verification: project rules, 24 phase plans each with a pass/fail gate, reviewing the evidence and testing on real hardware. The result plays my own cartridges with saves, save states and sound, runs on a Steam Deck, and passes the standard community test ROMs (Blargg, Mooneye, acid2, jsmolka).</p>
+    <p><em>Rust · Claude Code · Nov 2026</em> — <a href="https://github.com/JacopoGhirri/GB_SD_emulator">Code and write-up on GitHub</a>.</p>
+</div>

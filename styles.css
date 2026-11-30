@@ -314,6 +314,32 @@ a:hover {
     text-decoration: underline;
 }
 
+/* Image floated left of a card's text; the card grows to contain it */
+.project:has(.project-figure) {
+    display: flow-root;
+}
+
+.project-figure {
+    float: left;
+    width: 160px;
+    margin: 0.25rem 1.25rem 0.5rem 0;
+}
+
+.project-figure img {
+    display: block;
+    width: 160px;
+    max-width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+    border-radius: 4px;
+}
+
+.project-figure figcaption {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin-top: 0.35rem;
+}
+
 /* ========================================
    CV PAGE - DOWNLOAD BUTTON
    ======================================== */
@@ -553,6 +579,12 @@ footer a {
     nav ul {
         gap: 1rem;
         flex-wrap: wrap;
+    }
+
+    /* Side project images stack above the text on narrow screens */
+    .project-figure {
+        float: none;
+        margin: 0.25rem 0 1rem;
     }
 
     /* Layout */

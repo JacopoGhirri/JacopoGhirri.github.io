@@ -32,7 +32,7 @@ experience:
     location: "Montreal, Canada"
     start: "2025-09"
     end: "2026-02"
-    description: "Contributed to a Python/PyTorch repository on generative flow networks (GFlowNets) and adapted it to explore high-dimensional policy spaces in macroeconomic climate simulators, in collaboration with Prof. Alex Hernandez-Garcia."
+    description: 'Contributed to <a href="https://github.com/alexhernandezgarcia/gflownet" target="_blank">gflownet</a>, an open-source Python/PyTorch library for generative flow networks, and adapted it to explore high-dimensional policy spaces in macroeconomic climate simulators, in collaboration with Prof. Alex Hernandez-Garcia. Alongside this research, extended the library''s Set environment to be invariant to permutations of identical elements, with a stochastic backward step and the corresponding correction to backward probabilities.'
   - title: "Affiliated Researcher"
     institution: "RFF-CMCC European Institute on Economics and the Environment (EIEE)"
     url: "https://www.eiee.org/member/jacopo-ghirri/"

@@ -8,6 +8,13 @@ nav: side-projects
 <h2>Things I build for fun, outside research</h2>
 
 <div class="project">
+    <h3>mcrisk: Monte Carlo risk engine</h3>
+    <p>A Monte Carlo library for portfolio risk, taken from the math to a published package. A Rust engine simulates the losses, a typed Python API returns Value-at-Risk and Expected Shortfall with confidence intervals, and automated releases ship prebuilt wheels for Linux, macOS and Windows.</p>
+    <p>On eight threads it simulates a linear portfolio 8.9× faster than vectorized NumPy, and 1.2× faster than the same algorithm compiled with Numba (1.4× on one thread).</p>
+    <p><em>Python · Rust · Dec 2026</em> — <a href="https://github.com/JacopoGhirri/mcrisk">Code on GitHub</a>, <a href="https://pypi.org/project/mcrisk/">PyPI<span id="mcrisk-version"></span></a>, <a href="https://jacopoghirri.github.io/mcrisk/">documentation</a>.</p>
+</div>
+
+<div class="project">
     <h3>Game Boy / GBC / GBA emulator</h3>
     <figure class="project-figure">
         <img src="/images/side-projects/cgb-acid2.png" alt="The emulator's output for the cgb-acid2 test ROM: a smiley face drawn only when the graphics are emulated correctly" width="160" height="144">
@@ -17,3 +24,11 @@ nav: side-projects
     <p>The result plays my own cartridges with saves, save states and sound, runs on a Steam Deck, and passes the standard community test ROMs (Blargg, Mooneye, acid2, jsmolka).</p>
     <p><em>Rust · Claude Code · Nov 2026</em> — <a href="https://github.com/JacopoGhirri/GB_SD_emulator">Code and write-up on GitHub</a>.</p>
 </div>
+
+<script>
+    // Show the latest published version; the link stays plain "PyPI" if the request fails
+    fetch('https://pypi.org/pypi/mcrisk/json')
+        .then(r => r.ok ? r.json() : Promise.reject(r.status))
+        .then(d => { document.getElementById('mcrisk-version').textContent = ' v' + d.info.version; })
+        .catch(() => {});
+</script>

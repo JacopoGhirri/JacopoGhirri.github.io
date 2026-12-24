@@ -55,7 +55,7 @@ education:
     location: "Milan, Italy"
     start: "2023-06"
     end: "2026-09"
-    description: "<strong>Thesis:</strong> Evaluating Uncertainties and Robust Strategies in Climate Mitigation Scenarios<br><strong>Supervisor:</strong> Prof. Massimo Tavoni<br><strong>Projects:</strong> EUNICE (ERC), GEOCEP"
+    description: "<strong>Thesis:</strong> Evaluating Uncertainties and Robust Strategies in Climate Mitigation Scenarios<br><strong>Supervisor:</strong> Prof. Massimo Tavoni<br><strong>Projects:</strong> <a href='https://www.eunice-erc.eu/' target='_blank'>EUNICE (ERC)</a>, <a href='https://cordis.europa.eu/project/id/870245/' target='_blank'>GEOCEP</a>"
   - title: "M.Sc. Mathematical Engineering - Statistical Learning"
     institution: "Politecnico di Milano"
     url: "https://www.mate.polimi.it/"
